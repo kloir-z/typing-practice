@@ -24,6 +24,7 @@ const TypingPractice: React.FC = () => {
       reset();
       generatePracticeText();
       setShowRecords(false);
+      setShowSettings(false);
       typingAreaRef.current.focus();
     }
   };
